@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA SPORTS - Nutrición</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="encabezado">
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <img src="imagenes/logo.jpg" alt="Logo IA SPORTS" class="logo">
+    <h1>IA SPORTS</h1>
+    <p>Guía de nutrición deportiva</p>
+  </header>
+
+  <nav class="menu-lateral" id="menuLateral">
+    <a href="IaSports.html">🏠 Inicio</a>
+    <a href="Entrenamientos.html">🏃🏼 Entrenamientos</a>
+    <a href="Estiramientos.html">🤸🏼 Estiramientos</a>
+    <a href="Nosotros.html">👥 Nosotros</a>
+    <a href="Consejos.html">💡 Consejos</a>
+    <a href="Nutricion.html">🍎 Nutrición</a>
+    <a href="Contactos.html">📱 Contactos</a>
+    <hr>
+    <a href="#">⚙️ Configuración</a>
+    <a href="#">❓ Ayuda</a>
+    <a href="index.html">🚪 Cerrar sesión</a>
+  </nav>
+
+  <main class="contenido">
+    <section class="principal">
+      <h2>¿Por qué es importante la nutrición?</h2>
+        <p>
+          Una alimentación balanceada potencia el rendimiento físico y mental. 
+          Los nutrientes adecuados ayudan a la recuperación muscular y a mantener un nivel de energía óptimo.
+        </p>
+        <ul>
+          <li>🍎 Frutas y verduras frescas</li>
+          <li>🥩 Proteínas magras</li>
+          <li>🥖 Carbohidratos complejos</li>
+          <li>💧 Agua y electrolitos</li>
+        </ul>
+<h3>Registrar nueva dieta</h3>
+<div class="form-container">
+<form action="/IASPORTS/controlador/cIASports.php" method="POST" class="formulario-box">
+    <input type="hidden" name="accion" value="agregar_dieta">
+
+    <label>Nombre de la dieta:</label>
+    <input type="text" name="nombre" required>
+
+    <label>Descripción:</label>
+    <textarea name="descripcion" required></textarea>
+
+    <label>Calorías diarias:</label>
+    <input type="number" name="calorias" required>
+
+    <button type="submit">Guardar dieta</button>
+</form>
+</div>
+    </section>
+
+    <aside class="lateral">
+        <img src="imagenes/nutricion.jpeg" alt="nutricion">
+    </aside>
+  </main>
+
+  <footer class="pie">
+    <p>© 2025 IA SPORTS | Innovación y rendimiento</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLateral');
+      menu.classList.toggle('visible');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA SPORTS - Estiramientos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="encabezado">
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <img src="imagenes/logo.jpg" alt="Logo IA SPORTS" class="logo">
+    <h1>IA SPORTS</h1>
+    <p>Estiramientos y Flexibilidad</p>
+  </header>
+
+  <nav class="menu-lateral" id="menuLateral">
+    <a href="IaSports.html">🏠 Inicio</a>
+    <a href="Entrenamientos.html">🏃🏼 Entrenamientos</a>
+    <a href="Estiramientos.html">🤸🏼 Estiramientos</a>
+    <a href="Nosotros.html">👥 Nosotros</a>
+    <a href="Consejos.html">💡 Consejos</a>
+    <a href="Nutricion.html">🍎 Nutrición</a>
+    <a href="Contactos.html">📱 Contactos</a>
+    <hr>
+    <a href="#">⚙️ Configuración</a>
+    <a href="#">❓ Ayuda</a>
+    <a href="index.html">🚪 Cerrar sesión</a>
+  </nav>
+
+  <main class="contenido">
+    <section class="principal">
+      <h2>Importancia de los Estiramientos</h2>
+            <p>
+                Los estiramientos son una parte esencial de cualquier rutina deportiva. Ayudan a mejorar la flexibilidad,
+                reducir el riesgo de lesiones y preparar los músculos antes del ejercicio físico intenso.
+            </p>
+            <p>
+                También permiten una mejor recuperación después del entrenamiento, favoreciendo la circulación y reduciendo
+                la rigidez muscular.
+            </p>
+
+        <h3>Tipos de Estiramientos</h3>
+            <ul>
+                <li>Estiramiento estático</li>
+                <li>Estiramiento dinámico</li>
+                <li>Estiramiento balístico</li>
+                <li>Estiramiento pasivo</li>
+            </ul>
+
+        <img src="imagenes/estira.jpeg" alt="estiramiento" class="imagen-entrenamiento">
+        <div class="form-container">
+        <h4>Registrar progreso</h4>
+    <form action="/IASPORTS/controlador/cIASports.php" method="POST" class="formulario-box">
+    <input type="hidden" name="accion" value="agregar_progreso">
+
+    <label>ID Usuario:</label>
+    <input type="number" name="usuario_id" required>
+
+    <label>Peso (kg):</label>
+    <input type="number" step="0.1" name="peso" required>
+
+    <label>IMC:</label>
+    <input type="number" step="0.1" name="imc" required>
+
+    <label>Grasa corporal (%):</label>
+    <input type="number" step="0.1" name="grasa_corporal" required>
+
+    <label>Medida de cintura (cm):</label>
+    <input type="number" step="0.1" name="medida_cintura" required>
+
+    <button type="submit">Guardar progreso</button>
+    </form>
+</div>
+    </section>
+
+    <aside class="lateral">
+        <h3>Consejo</h3>
+            <p>
+                Realiza estiramientos suaves antes y después de cada entrenamiento. Mantén cada posición entre 15 y 30 segundos
+                sin rebotes.
+            </p>
+                <img src="imagenes/estira1.jpeg" alt="estiramiento" class="imagen-lateral">
+    </aside>
+  </main>
+
+  <footer class="pie">
+   <p>© 2025 IA SPORTS | Innovación y rendimiento</p>
+   <a href="https://www.mayoclinic.org/es/healthy-lifestyle/fitness/in-depth/stretching/art-20047931" target="_blank">Más sobre estiramientos</a>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menuLateral');
+      menu.classList.toggle('visible');
+    }
+  </script>
+</body>
+</html>
+
+

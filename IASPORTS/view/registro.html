@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA SPORTS - Registro</title>
+  <link rel="stylesheet" href="../css/style.css"> 
+</head>
+<body>
+  <section class="form-container">
+    <form class="Formulario" action="../controlador/cRegUsuario.php" method="POST">
+      <img src="../imagenes/logo.jpg" alt="Logo IA SPORTS" class="logo">
+      <h1>Registro</h1>
+
+      <div class="input-box">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+      </div>
+
+      <div class="input-box">
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" placeholder="Crea un nombre de usuario" required>
+      </div>
+
+      <div class="input-box">
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" placeholder="Ingresa tu correo electrónico" required>
+      </div>
+
+      <div class="input-box">
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" placeholder="Crea una contraseña" required>
+      </div>
+
+      <div class="input-box">
+        <label for="confirmar">Confirmar contraseña:</label>
+        <input type="password" id="confirmar" name="confirmar" placeholder="Confirma tu contraseña" required>
+      </div>
+
+      <div class="input-box">
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" placeholder="Ingresa tu edad" min="1" max="100" required>
+      </div>
+
+      <div class="input-box">
+        <label for="sexo">Sexo:</label>
+        <select id="sexo" name="sexo" required>
+          <option value="">Selecciona una opción</option>
+          <option value="Masculino">Masculino</option>
+          <option value="Femenino">Femenino</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+
+      <div class="input-box">
+        <label for="altura">Altura (cm):</label>
+        <input type="number" id="altura" name="altura" placeholder="Ej. 175" required>
+      </div>
+
+      <div class="input-box">
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" name="peso" placeholder="Ej. 68" required>
+      </div>
+
+      <div class="input-box">
+        <label for="objetivo">Objetivo:</label>
+        <select id="objetivo" name="objetivo" required>
+          <option value="">Selecciona tu objetivo</option>
+          <option value="Bajar de peso">Bajar de peso</option>
+          <option value="Ganar masa muscular">Ganar masa muscular</option>
+          <option value="Mantenerme en forma">Mantenerme en forma</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Registrarse</button>
+
+      <p class="login-link">¿Ya tienes una cuenta? <a href="../index.html">Inicia sesión aquí</a></p>
+    </form>
+  </section>
+</body>
+</html>
